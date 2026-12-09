@@ -14,7 +14,7 @@
     * 工具：[ChatGPT](https://chat.openai.com/)、[Bing Chat](https://www.microsoft.com/en-us/edge/features/bing-chat?form=MT00D8)、[Bard](https://bard.google.com/chat?hl=zh-TW)、[Github Copilot](https://github.com/features/copilot)
  * 影像類：
     * 技術：生成對抗網路（GAN）、擴散模型（Diffusion Model）
-    * 工具：[Stable Diffusion](https://stablediffusionweb.com/)、[Image Creator](https://www.bing.com/create)、[Midjourney](https://legacy.midjourney.com/showcase/recent/)、[Runway](https://runwayml.com/)、[Pika Labs](https://www.pika.art/)
+    * 工具：[Stable Diffusion](https://yeri.ai/)、[Image Creator](https://www.bing.com/create)、[Midjourney](https://legacy.midjourney.com/showcase/recent/)、[Runway](https://runwayml.com/)、[Pika Labs](https://www.pika.art/)
  * 音訊類：
     * 技術：文字轉語音、自然語言翻譯
     * 應用：[Nvidia NeMo](https://github.com/NVIDIA/NeMo)、[OpenAI Whipser](https://openai.com/research/whisper)
